@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promotion 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<button id="music" aria-pressed="false">🔇 Activer le son</button>
+<section id="home" class="card">
+  <div class="env" aria-hidden="true">💌</div>
+  <h1>Your 2027 Promotion Letter</h1>
+  <p>3andek courrier officiel! Ekteb esmek bech t7ell el jawab 🎀<br><small>🔊 Hell el sout... el natija fiha suspense 🤫</small></p>
+  <form id="form">
+    <input id="name" maxlength="30" placeholder="Ton prénom" aria-label="Ton prénom">
+    <div><button>Ouvrir la lettre 💗</button></div>
+  </form>
+</section>
+
+<section id="letter" hidden>
+  <div class="card">
+    <p>🎓 Certificat officiel de promotion ✨</p>
+    <h2>Mes meilleures félicitations !</h2>
+    <div id="who"></div>
+    <p><b>Vous êtes promu(e) avec moi en 2027</b> Après une enquête approfondie sur votre gentillesse, vos bêtises et votre niveau de folie, le comité a pris une décision irrévocable… 😇<br>Mabrouk, tra9it m3aya!</p>
+    <p>Que votre année soit remplie de belles choses, de moments cute et de créativité 🌸<br>Nchallah 3amek ykoun b kolou farha w njeh </p>
+    <div class="score">Soulouk (bonne conduite) : 100/100 😂<div class="bar"><i></i></div><small>La commission n'a rien vu. Mechni nara ya 3azeza 🙈</small></div>
+    <div class="stamps"><span class="stamp">APPROVED ✓</span><span class="stamp">PROMOTED ★</span></div>
+  </div> 
+  <button id="gift">🎁 Ouvrir la surprise💞</button>
+  <div id="surprise" class="card" hidden aria-live="polite">
+    <h2>Surprise ! 🎉</h2>
+    <p>Tu as gagné pour 2027 💞:<br>🌷 365 jours de bonheur<br>📱	Des messages inutiles en illimité, même à 3h du matin<br>🛟	Une amie disponible en cas de crise, de stress ou de choix de tenue<br>🫶	Un soutien illimité, sans abonnement ni frais cachés <br>😂	365 jours de fous rires, même pour des blagues nulles<br>🤪	Un droit officiel à la folie, valable toute l'année<br>🎧	Des vocaux de 7 minutes pour raconter une histoire de 30 secondes</p>
+    <p><strong>Attention :</strong> le renouvellement pour 2028 dépendra de ton comportement. Je garde un œil sur toi👀👀😌</p>
+    <p>Avec amour et beaucoup de folie💞<br><strong>Ta personne préférée RouRou 💌</strong></p> 
+  </div>
+  <div><button id="back">💌 Autre prénom</button></div>
+<div style="margin-top:17px"><button class="secondary" onclick="party()">🎊 Encore des confettis !</button><button class="secondary" onclick="toggleMusic()" id="musicBtn">♫ Activer la petite mélodie</button></div>
+  <footer>Document officiel, signé par le comité des amis incroyables ♡<br>Aucune réclamation ne sera acceptée.</footer>
+</section>
+</main>
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
